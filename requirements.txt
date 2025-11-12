@@ -1,0 +1,14 @@
+selenium>=4.38.0
+pytest>=9.0.0
+webdriver-manager>=4.0.2
+
+# Reportes visuales
+pytest-html>=4.1.1
+allure-pytest>=2.13.2
+pytest-xdist>=3.5.0
+
+# Playwright (alternativa con UI mode visual)
+playwright>=1.40.0
+pytest-playwright>=0.4.3
+
+
